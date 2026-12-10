@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Working of HTML Hyperlinks</title>
+</head>
+<body>
+    <h1 id="top">Understanding HTML Hyperlinks (&lt;a&gt; Tag)</h1>
+    <p>The <code>&lt;a&gt;</code> (anchor) tag is used to create hyperlinks that allow users to navigate from one page or section to another.</p>
+    <section>
+        <h2>1. The <code>href</code> Attribute (Hypertext Reference)</h2>
+        <p>The <code>href</code> attribute specifies the destination URL or address the link points to.</p>
+        <ul>
+            <li>
+                <strong>External Link:</strong> Opens another website.<br>
+                <a href="https://wikipedia.org">Visit Wikipedia</a>
+            </li>
+            <li>
+                <strong>Email Link (mailto:):</strong> Opens the user's default email app.<br>
+                <a href="mailto:student@example.com">Send an Email to student@example.com</a>
+            </li>
+            <li>
+                <strong>Phone Link (tel:):</strong> Prompts a call on supported devices.<br>
+                <a href="tel:+9112345678">Call +91 12345678</a>
+            </li>
+            <li>
+                <strong>Bookmark Link (#id):</strong> Jumps to a specific section on the same page.<br>
+                <a href="#bottom-section">Jump to the Bottom Section</a>
+            </li>
+        </ul>
+    </section>
+    <section>
+        <h2>2. The <code>target</code> Attribute</h2>
+        <p>The <code>target</code> attribute controls <em>where</em> the linked document will open.</p>
+        <ul>
+            <li>
+                <strong><code>target="_self"</code> (Default):</strong> Opens the link in the same browser tab/window.<br>
+                <a href="https://example.com" target="_self">Open Example.com in Same Tab</a>
+            </li>
+            <li>
+                <strong><code>target="_blank"</code>:</strong> Opens the link in a new browser tab or window.<br>
+                <a href="https://example.com" target="_blank" rel="noopener noreferrer">Open Example.com in New Tab</a>
+            </li>
+            <li>
+                <strong><code>target="_parent"</code>:</strong> Opens the link in the parent frame (useful when working with nested <code>&lt;iframe&gt;</code> elements).<br>
+                <a href="https://example.com" target="_parent">Open in Parent Frame</a>
+            </li>
+            <li>
+                <strong><code>target="_top"</code>:</strong> Breaks out of all frames and opens the link in the full browser window.<br>
+                <a href="https://example.com" target="_top">Open in Full Window</a>
+            </li>
+        </ul>
+    </section>
+    <section id="bottom-section">
+        <h2>3. Page Bookmark Destination</h2>
+        <p>You jumped here using <code>href="#bottom-section"</code>, which matches the <code>id="bottom-section"</code> attribute of this section.</p>
+        <a href="#top">Back to Top</a>
+    </section>
+
+</body>
+</html>
