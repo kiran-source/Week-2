@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>HTML Table</title>
+    <style>
+        table,
+        th,
+        td {
+            border: 1px solid black;
+            border-collapse: collapse;
+        }
+    </style>
+</head>
+
+<body>
+    <h2>Student Details</h2>
+    <table border="1" style="width:100%">
+        <tr>
+            <th colspan="3">Student Information(Column Span)</th>
+        </tr>
+        <tr>
+            <th>Roll No</th>
+            <th>Name</th>
+            <th>Branch</th>
+        </tr>
+        <tr>
+            <td>121</td>
+            <td>Kiran</td>
+            <td rowspan="2">CSE-AI(Row Span)</td>
+        </tr>
+        <tr>
+            <td>122</td>
+            <td>Rahul</td>
+        </tr>
+        <tr>
+            <td>123</td>
+            <td>Priya</td>
+            <td>CSE</td>
+        </tr>
+    </table>
+</body>
+
+</html>
